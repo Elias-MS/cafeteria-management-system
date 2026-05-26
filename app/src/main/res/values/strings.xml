@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Cafeteria App</string>
+    <string name="welcome">Welcome</string>
+    <string name="announcements">Announcements</string>
+    <string name="weekly_menu">Weekly Menu</string>
+    <string name="feedback">Feedback</string>
+    <string name="profile">Profile</string>
+    <string name="student">Student</string>
+    <string name="no_announcements">No announcements at this time</string>
+    <string name="account_status">Account Status</string>
+    <string name="cafeteria_eligibility">Cafeteria Eligibility</string>
+    <string name="logout">Logout</string>
+    <string name="meal_history">Meal History</string>
+    <string name="digital_id">Digital ID</string>
+    <string name="language">Language</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="change_password">Change Password</string>
+    <string name="current_password">Current Password</string>
+    <string name="new_password">New Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="update">Update</string>
+    <string name="select_image">Select Image</string>
+    <string name="success_update">Updated Successfully</string>
+    <string name="failed_update">Update Failed</string>
+</resources>

@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">ካፌቴሪያ መተግበሪያ</string>
+    <string name="welcome">እንኳን ደህና መጡ</string>
+    <string name="announcements">ማስታወቂያዎች</string>
+    <string name="weekly_menu">ሳምንታዊ ሜኑ</string>
+    <string name="feedback">ግብረመልስ</string>
+    <string name="profile">ፕሮፋይል</string>
+    <string name="student">ተማሪ</string>
+    <string name="no_announcements">በአሁኑ ጊዜ ምንም ማስታወቂያ የለም</string>
+    <string name="account_status">የመለያ ሁኔታ</string>
+    <string name="cafeteria_eligibility">የካፌቴሪያ ብቃት</string>
+    <string name="logout">ውጣ</string>
+    <string name="meal_history">የምግብ ታሪክ</string>
+    <string name="digital_id">ዲጂታል መታወቂያ</string>
+    <string name="language">ቋንቋ</string>
+    <string name="edit_profile">ፕሮፋይል አሻሽል</string>
+    <string name="change_password">የይለፍ ቃል ቀይር</string>
+    <string name="current_password">የአሁኑ የይለፍ ቃል</string>
+    <string name="new_password">አዲስ የይለፍ ቃል</string>
+    <string name="confirm_password">የይለፍ ቃል አረጋግጥ</string>
+    <string name="update">አሻሽል</string>
+    <string name="select_image">ምስል ምረጥ</string>
+    <string name="success_update">በተሳካ ሁኔታ ተሻሽሏል</string>
+    <string name="failed_update">ማሻሻል አልተሳካም</string>
+</resources>

@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">ካፌቴሪያ መተግበሪያ</string>
+    <string name="welcome">እንቋዕ ብደሓን መጻእኩም</string>
+    <string name="announcements">መግለጺታት</string>
+    <string name="weekly_menu">ሰሙናዊ ሜኑ</string>
+    <string name="feedback">ርኢቶ</string>
+    <string name="profile">ፕሮፋይል</string>
+    <string name="student">ተመሃራይ</string>
+    <string name="no_announcements">ሕጂ ዝኾነ መግለጺ የለን</string>
+    <string name="account_status">ኩነታት መለለዪ</string>
+    <string name="cafeteria_eligibility">ብቕዓት ካፌቴሪያ</string>
+    <string name="logout">ውጻእ</string>
+    <string name="meal_history">ታሪክ መግቢ</string>
+    <string name="digital_id">ዲጂታል መታወቂያ</string>
+    <string name="language">ቋንቋ</string>
+    <string name="edit_profile">ፕሮፋይል አሐድስ</string>
+    <string name="change_password">መለለዪ ቃል ቀይር</string>
+    <string name="current_password">ናይ ሕጂ መለለዪ ቃል</string>
+    <string name="new_password">ሓድሽ መለለዪ ቃል</string>
+    <string name="confirm_password">መለለዪ ቃል አረጋግጽ</string>
+    <string name="update">አሐድስ</string>
+    <string name="select_image">ስእሊ መረጽ</string>
+    <string name="success_update">ብተዓወት ተሓዲሱ</string>
+    <string name="failed_update">ምሕዳስ ኣይተዓወተን</string>
+</resources>

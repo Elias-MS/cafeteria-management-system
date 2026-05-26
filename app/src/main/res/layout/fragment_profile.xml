@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/deep_navy"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- OFFLINE BANNER: shown only when network is unavailable -->
+    <TextView
+        android:id="@+id/tvOfflineBanner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="⚠ Offline Mode — Showing cached data"
+        android:textColor="#FFF"
+        android:textSize="13sp"
+        android:gravity="center"
+        android:background="#BFFF6F00"
+        android:padding="8dp"
+        android:layout_marginBottom="12dp"
+        android:visibility="gone" />
+
+    <!-- Profile Info Card -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_glass_card"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="32dp"
+        android:layout_marginBottom="24dp">
+
+        <ImageView
+            android:id="@+id/imgProfileCard"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_marginBottom="16dp"
+            android:src="@drawable/ic_account_circle"
+            app:tint="@color/mauve_pink" />
+
+        <TextView
+            android:id="@+id/tvProfileName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Student Name"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvProfileId"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ID: 12345678"
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tvProfileType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Regular Student"
+            android:textColor="@color/soft_blue"
+            android:textSize="14sp"
+            android:layout_marginTop="4dp" />
+            
+        <View
+            android:layout_width="40dp"
+            android:layout_height="2dp"
+            android:background="@color/soft_blue"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/tvProfileDept"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Department of Computer Science"
+            android:textColor="@color/light_pink"
+            android:textSize="16sp" />
+    </LinearLayout>
+
+    <!-- Language Selection Section -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="24dp"
+        android:weightSum="3">
+
+        <LinearLayout
+            android:id="@+id/layoutLangAmharic"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:clickable="true"
+            android:focusable="true">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="አማርኛ"
+                android:textColor="@color/white" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layoutLangTigrinya"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:clickable="true"
+            android:focusable="true">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ትግርኛ"
+                android:textColor="@color/white" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layoutLangEnglish"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:clickable="true"
+            android:focusable="true">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="English"
+                android:textColor="@color/white" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Action Buttons -->
+    <Button
+        android:id="@+id/btnEditProfile"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Edit Profile"
+        android:textColor="@color/white"
+        android:background="@drawable/bg_input_field"
+        android:layout_marginBottom="12dp"
+        android:textAllCaps="false"
+        android:drawableStart="@drawable/ic_edit"
+        android:paddingStart="20dp"
+        android:drawablePadding="12dp" />
+
+    <Button
+        android:id="@+id/btnLogout"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Logout"
+        android:textColor="@color/mauve_pink"
+        android:background="@drawable/bg_input_field"
+        android:textAllCaps="false"
+        android:drawableStart="@drawable/ic_logout"
+        android:paddingStart="20dp"
+        android:drawablePadding="12dp" />
+
+</LinearLayout>

@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Dark theme (same as day since our app is inherently dark) -->
+    <style name="Base.Theme.Cafeteria_Mobile_App" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryContainer">@color/dark_navy</item>
+        <item name="colorOnPrimary">@color/light_pink</item>
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="colorSecondaryContainer">@color/mauve_pink</item>
+        <item name="colorOnSecondary">@color/deep_navy</item>
+        <item name="colorTertiary">@color/colorTertiary</item>
+        <item name="colorSurface">@color/deep_navy</item>
+        <item name="colorOnSurface">@color/light_pink</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="android:colorBackground">@color/deep_navy</item>
+        <item name="android:statusBarColor">@color/deep_navy</item>
+        <item name="android:navigationBarColor">@color/bottomnav_bg</item>
+        <item name="android:windowBackground">@color/deep_navy</item>
+    </style>
+</resources>
